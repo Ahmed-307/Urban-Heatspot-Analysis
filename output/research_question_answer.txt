@@ -1,0 +1,7 @@
+Research question: Which factors explain urban heat hotspots better: surface characteristics or urban-form characteristics?
+
+Model performance improved from R2=-0.836 (Model A) to R2=0.268 (best model), an increase of 1.104 as more urban-form variables were added.
+Feature importance balance in Model D favors urban-form characteristics (surface total=0.299, urban-form total=0.701).
+
+Conclusion: The combined evidence from R2 gains across model tiers and the Model D feature importance profile indicates that
+urban-form characteristics provide stronger explanatory power for urban heat hotspots in Augsburg, with surface features still contributing meaningful signal.
